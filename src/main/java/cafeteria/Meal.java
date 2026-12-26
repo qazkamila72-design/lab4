@@ -31,6 +31,8 @@ public class Meal {
     }
 
     public void addAllergen(String allergen) {
-        allergenList.add(allergen);
+        if (allergen != null && !allergen.isBlank() && !allergenList.contains(allergen)) {
+            allergenList.add(allergen);
+        }
     }
 }
